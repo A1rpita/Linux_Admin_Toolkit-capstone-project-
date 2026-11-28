@@ -1,0 +1,13 @@
+====================================
+         LOG ANALYSIS REPORT
+====================================
+Date       : Sat Nov 28 12:05:24 UTC 2026
+Log file   : /home/arpita_singh/Linux_Admin_Toolkit/sample_data/empty_log.txt
+Errors     : 0
+Warnings   : 0
+
+ERROR ENTRIES:
+No error entries found.
+
+WARNING ENTRIES:
+No warning entries found.

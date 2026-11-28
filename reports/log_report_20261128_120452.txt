@@ -1,0 +1,15 @@
+====================================
+         LOG ANALYSIS REPORT
+====================================
+Date       : Sat Nov 28 12:04:52 UTC 2026
+Log file   : /home/arpita_singh/Linux_Admin_Toolkit/sample_data/sample_log.txt
+Errors     : 2
+Warnings   : 2
+
+ERROR ENTRIES:
+ERROR: Backup process failed
+ERROR: Service connection failed
+
+WARNING ENTRIES:
+WARNING: Memory usage is high
+WARNING: Disk usage approaching limit
